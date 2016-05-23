@@ -1,5 +1,14 @@
    **INSTALLATION**   
 
+- Install a working raspbian imange on the Raspberry pi
+To install system on a raspberry pi 2 with the touchscreen you can download a raspian image with all the touchscreen drivers preinstalled here : https://drive.google.com/file/d/0B2SuLGFxizpVMzRtODVkN0tZVjA/view?usp=sharing Copy them on a SD card, you can use Rufus for that : https://rufus.akeo.ie/ Copy the RTKBASE folder in the /home/pi folder (still have problem with absolute path).
+
+-launch the RTKBASE file in the RTKBASE folder to start the GUI, the is also a RTKBASE.sh script , you can use it to launch the GUI at startup in the autostart file of raspian in the folder /etc/xdg/lxsession/LXDE-pi/ , edit the autostart file and add the path of the RTKBASE.sh : @/etc/xdg/lxsession/LXDE-pi/RTKBASE.sh
+
+If you dont use the RTKBASE.sh script to launch the GUI, some graphics may not appear and the power off button will not work. you have to lauch the GUI as root to make it work for the moment (I'm still looking for the good trick to to a clean shutdown)
+
+
+Before compiling :
 - 1.) Create the static library: From a terminal (in the lib folder) start ./make-library.sh order. The file librtk.appear if the construction of the library was carried out optimally. The file must rtklib.hremain at the same level as librtk.a. 
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Libraryinstall.jpg)
