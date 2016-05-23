@@ -6,11 +6,11 @@
 
 https://drive.google.com/file/d/0B2SuLGFxizpVMzRtODVkN0tZVjA/view?usp=sharing
 
-Copy them on a SD card, you can use Rufus for that :+1: 
+Create a bootable SD card with the downloaded disk image, you can use Rufus for that : 
 
 https://rufus.akeo.ie/ 
 
-Copy the RTKBASE folder in the /home/pi folder (still have problem with absolute path).
+- Copy the RTKBASE folder in the /home/pi folder (still have problem with absolute path).
 
 - launch the RTKBASE file in the RTKBASE folder to start the GUI, the is also a RTKBASE.sh script , you can use it to launch the GUI at startup in the autostart file of raspian in the folder /etc/xdg/lxsession/LXDE-pi/ .Edit the autostart file and add the path of the RTKBASE.sh :
 
