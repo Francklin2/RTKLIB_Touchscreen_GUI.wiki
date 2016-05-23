@@ -1,6 +1,6 @@
-**Welcome to the RTKLIB_Touchscreen_GUI wiki!**
+**Welcome to the RTKLIB_Touchscreen_GUI wiki !**
 
-It's still under construction...., for now this a copy of the user manual
+It's still under construction....
 
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Mainscreen.jpg)
