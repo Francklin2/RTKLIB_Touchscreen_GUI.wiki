@@ -24,7 +24,24 @@ Before compiling :
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Libraryinstall.jpg)
 
-- 2.) .pro files and project: Launch the .pro file in QT. Make a "clean all" then "run qmake" then "Build All" then "run". The RTKBASE interface must embark. Otherwise, go to 3.);   
+- 2.) Compile .pro files and project: 
+
+ o Compiling with Qt4: Launch the .pro file. Make a "clean all" then "run qmake" then "Build All" then "run". The RTKBASE interface must embark. Otherwise, go to 3.); 
+
+ o Compiling with Qmake : Install qmake with `sudo apt-get install qt4-qmake` ,in the RTKBASE folder enter the following command to compile RTKBASE : `
+
+Cleanup the files:
+
+`make clean`
+
+RTKBASE Compilation:
+
+`qmake`
+
+`make``   
+
+
+  
 - 3.) File access Rights  Think about putting rights into "execution" of the .pro well as executable file.Warning: Raspberry does not maintain an updated clock! Copying new filescompile may result in errorbecause the Raspberry notes file change schedulesin the future ... Check the time, adjust, via GPS or internet (automatic)!  
 
 
