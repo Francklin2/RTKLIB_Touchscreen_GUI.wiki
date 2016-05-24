@@ -8,7 +8,7 @@ The 6 UBX configuration files
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/ConfFilesUBX.jpg)
 
-Inside the UBX files you can edit the input port and stream (in blue), if you want to record a log for post processing, it can be activated in logstr1-type=file and in logstr1-path= you can add the path of a USB drive before the filename to record the log on it
+Inside the UBX files you can edit the input type, path and format (in blue), if you want to record a log for post processing, it can be activated in logstr1-type=file and in logstr1-path= you can add the path of a USB drive before the filename to record the log on it
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/ConfFilesPPP.jpg)
 
