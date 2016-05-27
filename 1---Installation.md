@@ -39,6 +39,7 @@ Cleanup the files:
 RTKBASE Compilation:
 
 `qmake`
+
 `make`
 
 Now you can run the software by typing in the terminal :
