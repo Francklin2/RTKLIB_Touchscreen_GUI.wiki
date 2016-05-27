@@ -14,7 +14,27 @@ Inside the UBX files you can edit the input type, path and format (in blue), if 
 
 - For more detail about setting the conf files you can look the RTKLIB 2.42 manual in the /doc folder.
 
-Note that : 
+**-How to Get a free NTRIP account to test RTKBASE:**
+
+**G**o to the GNSS data center to register : 
+
+https://register.rtcm-ntrip.org/cgi-bin/registration.cgi
+
+A world map of the Ntrip stations is avalaible here to find the nearest station:
+
+https://igs.bkg.bund.de/map/map
+
+When you have a user accout and password you have to setup the input stream (inpstr3 or inpstr2 if you want to use the NTRIP station as a base)
+
+`inpstr3-path=login:password@www.euref-ip.net:2101/BRST0`
+
+
+here `www.euref-ip.net:2101` is the provider adress and `/BRST0` is the name of the station you want to use. You can also use the windows GUI to brownse stations .
+ 
+
+
+
+**Note that:** 
 
 - To perform the "NTRIP caster" must use "static";
 
