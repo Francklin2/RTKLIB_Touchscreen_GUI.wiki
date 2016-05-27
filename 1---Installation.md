@@ -20,8 +20,8 @@ If you dont use the RTKBASE.sh script to launch the GUI, some graphics may not a
 
 Before compiling :
 - 1.) Create the static library: From a terminal (in the lib folder) run : 
-'chmod +x make-library.sh
-./make-library.sh'
+`chmod +x make-library.sh`
+`./make-library.sh`
 The file librtk.appear if the construction of the library was carried out optimally. The file must rtklib.hremain at the same level as librtk.a. 
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Libraryinstall.jpg)
@@ -38,11 +38,11 @@ Cleanup the files:
 
 RTKBASE Compilation:
 
-`qmake
-make`
+`qmake`
+`make`
 
 Now you can run the software by typing in the terminal :
-'./RTKBASE'
+`./RTKBASE`
   
 - 3.) File access Rights  Think about putting rights into "execution" of the .pro well as executable file.Warning: Raspberry does not maintain an updated clock! Copying new filescompile may result in errorbecause the Raspberry notes file change schedulesin the future ... Check the time, adjust, via GPS or internet (automatic)!  
 
