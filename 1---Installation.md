@@ -22,6 +22,7 @@ Before compiling :
 - 1.) Create the static library: From a terminal (in the lib folder) run : 
 
 `chmod +x make-library.sh`
+
 `./make-library.sh`
 
 The file librtk.appear if the construction of the library was carried out optimally. The file must rtklib.hremain at the same level as librtk.a. 
