@@ -17,8 +17,9 @@ https://rufus.akeo.ie/
 
 If you dont use the RTKBASE.sh script to launch the GUI, some graphics may not appear and the power off button will not work. you have to lauch the GUI as root to make it work for the moment (I'm still looking for the good trick to to a clean shutdown)
 
+You can build the software with graphic interface (I) or terminal (II)
 
-Before compiling :
+I/ Building with Qt : 
 - 1.) Create the static library: From a terminal (in the lib folder) run : 
 
 `chmod +x make_library.sh`
@@ -33,17 +34,14 @@ The file librtk.appear if the construction of the library was carried out optima
 
  o Compiling with Qt4: Launch the .pro file. Make a "clean all" then "run qmake" then "Build All" then "run". The RTKBASE interface must embark. Otherwise, go to 3.); 
 
- o Compiling with Qmake : Install qmake with `sudo apt-get install qt4-qmake` ,in the RTKBASE folder enter the following command to compile RTKBASE : `
+II Building with terminal and Qmake 
+- 1.) Install qmake with 
 
-Cleanup the files:
+`sudo apt-get install qt4-qmake` 
 
-`make clean`
+in the RTKBASE folder enter the following command to compile RTKBASE : `
 
-RTKBASE Compilation:
-
-`qmake`
-
-`make`
+`./build_rtkbase.sh`
 
 Now you can run the software by typing in the terminal :
 `./RTKBASE`
