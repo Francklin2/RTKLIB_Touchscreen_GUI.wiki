@@ -35,7 +35,7 @@ The file librtk.appear if the construction of the library was carried out optima
  o Compiling with Qt4: Launch the .pro file. Make a "clean all" then "run qmake" then "Build All" then "run". The RTKBASE interface must embark. Otherwise, go to 3.); 
 
 II Building with terminal and Qmake 
-- 1.) Install qmake with 
+Install qmake with 
 
 `sudo apt-get install qt4-qmake` 
 
@@ -46,7 +46,9 @@ in the RTKBASE folder enter the following command to compile RTKBASE : `
 Now you can run the software by typing in the terminal :
 `./RTKBASE`
   
-- 3.) File access Rights  Think about putting rights into "execution" of the .pro well as executable file.Warning: Raspberry does not maintain an updated clock! Copying new filescompile may result in errorbecause the Raspberry notes file change schedulesin the future ... Check the time, adjust, via GPS or internet (automatic)!  
+
+Note : File access Rights  Think about putting rights into "execution" of the .pro well as executable file. 
+Warning: Raspberry does not maintain an updated clock! Copying new filescompile may result in errorbecause the Raspberry notes file change schedules in the future ... Check the time, adjust, via GPS or internet (automatic)!  
 
 
 - Conf files:  Some configuration files "type" are included in the source code folder. They are at used to launch the "Rover" mode.   
