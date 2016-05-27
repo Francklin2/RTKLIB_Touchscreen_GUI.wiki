@@ -20,7 +20,7 @@ If you dont use the RTKBASE.sh script to launch the GUI, some graphics may not a
 You can build the software with graphic interface (I) or terminal (II)
 
 
-**I Building with Qt : **
+**I Building with Qt**
 
 - 1.) Create the static library: From a terminal (in the lib folder) run : 
 
@@ -37,7 +37,7 @@ The file librtk.appear if the construction of the library was carried out optima
  o Compiling with Qt4: Launch the .pro file. Make a "clean all" then "run qmake" then "Build All" then "run". The RTKBASE interface must embark. Otherwise, go to 3.); 
 
 
-**II Building with terminal and Qmake **
+**II Building with terminal and Qmake**
 
 Install qmake with 
 
