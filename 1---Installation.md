@@ -17,7 +17,7 @@ https://rufus.akeo.ie/
 
 If you dont use the RTKBASE.sh script to launch the GUI, some graphics may not appear and the power off button will not work. you have to lauch the GUI as root to make it work for the moment (I'm still looking for the good trick to to a clean shutdown)
 
-You can build the software with graphic interface (I) or terminal (II)
+You can build the software with graphic interface (**I**) or terminal (**II**)
 
 
 **I Building with Qt**
