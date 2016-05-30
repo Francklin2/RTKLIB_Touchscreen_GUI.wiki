@@ -10,7 +10,7 @@ o Now select the "BASE" mode. Your radio-communication module must plugged and s
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Basemode1.jpg)
 
-o The input and output stream  selection button are not working for the moment, the actual configuration is preset for Ublox and serial output via the GPIO. (the stream setup will be put back in next release, the configuration string can be found in option_str2str.ccp)
+o The input and output stream  selection button are not working for the moment, the actual configuration is preset for Ublox and serial output via the GPIO. (the stream setup will be put back in next release, the configuration string can be found in optionstr2str.ccp)
 
 o Start the Base mode: the last position previously recorded will be recovered, Press the DEFAULT1 or DEFAULT2 button, the server will launch and you can  check the stream display now.
 
