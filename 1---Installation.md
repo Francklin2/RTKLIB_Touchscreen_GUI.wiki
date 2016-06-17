@@ -10,12 +10,14 @@ Create a bootable SD card with the downloaded disk image, you can use Rufus for 
 
 https://rufus.akeo.ie/ 
 
-- Copy the RTKBASE folder in the /home/pi folder 
-- launch the RTKBASE file in the RTKBASE folder to start the GUI, the is also a RTKBASE.sh script , you can use it to launch the GUI at startup in the autostart file of raspian in the folder /etc/xdg/lxsession/LXDE-pi/ .Edit the autostart file and add the path of the RTKBASE.sh :
-
- @/etc/xdg/lxsession/LXDE-pi/RTKBASE.sh
-
-If you dont use the RTKBASE.sh script to launch the GUI, some graphics may not appear and the power off button will not work. you have to lauch the GUI as root to make it work for the moment (I'm still looking for the good trick to to a clean shutdown)
+Open the terminal and clone the repository:
+git clone https://github.com/Francklin2/RTKLIB_Touchscreen_GUI
+Go to the RTKBASE directory:
+cd  RTKLIB_Touchscreen_GUI/RTKBASE/
+Run the script to compil:
+./build_rtkbase.sh
+Launch RTKBASE:
+./RTKBASE
 
 You can build the software with graphic interface (**I**) or terminal (**II**)
 
@@ -49,10 +51,53 @@ in the RTKBASE folder enter the following command to compile RTKBASE : `
 
 Now you can run the software by typing in the terminal :
 `./RTKBASE`
+
+
+**Autostart RTKBASE at boot :**                                                                          
+
+Very simple but many method to do it :
+
+1) Add software to rc.local 
+Run : 
+sed -i -e '$i \cd /home/pi/RTKLIB_Touchscreen_GUI/RTKBASE/ && RTKBASE\n' rc.local
+
+2) Use system root LXDE autostart : 
+Run : 
+sudo nano /etc/xdg/lxsession/LXDE-pi/autostart
+Add this :
+
+@/home/pi/RTKLIB_Touchscreen_GUI/RTKBASE/
+@RTKBASE
+3) Use user LXDE autostart : 
+Run : 
+nano ~/.config/lxsession/LXDE/autostart
+Add this :
+
+@/home/pi/RTKLIB_Touchscreen_GUI/RTKBASE/
+@RTKBASE
+4) Add desktop entry to user config : 
+Run : 
+nano ~/.config/autostart/rtkbase
+Copy paste entry below :
+
+[Desktop Entry]
+Name=RTKBASE
+Type=Application
+Comment=RTKLIB Touchscreen : graphic interface to use GNSS.
+Exec=/home/pi/RTKLIB_Touchscreen_GUI/RTKBASE/RTKBASE
+Make it executable : 
+chmod +x ~/.config/autostart/rtkbase
+
+Best way for me is option 4 because I do not use LXDE
+
+Source : http://www.raspberrypi-spy.co.uk/2014/05/how-to-autostart-apps-in-rasbian-lxde-desktop/ and Kikislater
+
+
+
   
 
-Note : File access Rights  Think about putting rights into "execution" of the .pro well as executable file. 
-Warning: Raspberry does not maintain an updated clock! Copying new filescompile may result in errorbecause the Raspberry notes file change schedules in the future ... Check the time, adjust, via GPS or internet (automatic)!  
+**Note :**  
+Warning: Raspberry does not maintain an updated clock! Copying new filescompile may result in error because the Raspberry notes file change schedules in the future ... Check the time, adjust, via GPS or internet (automatic)!  
 
 
 - Conf files:  Some configuration files "type" are included in the source code folder. They are at used to launch the "Rover" mode.   
