@@ -16,12 +16,19 @@ Create a bootable SD card with the downloaded disk image, you can use Rufus for 
 https://rufus.akeo.ie/ 
 
 Open the terminal and clone the repository:
+
 git clone https://github.com/Francklin2/RTKLIB_Touchscreen_GUI
-Go to the RTKBASE directory:
+
+-Go to the RTKBASE directory:
+
 cd  RTKLIB_Touchscreen_GUI/RTKBASE/
-Run the script to compil:
+
+-Run the script to compil:
+
 ./build_rtkbase.sh
-Launch RTKBASE:
+
+-Launch RTKBASE:
+
 ./RTKBASE
 
 You can build the software with graphic interface (**I**) or terminal (**II**)
@@ -41,7 +48,9 @@ The file librtk.appear if the construction of the library was carried out optima
 
 - 2.) Compile .pro files and project: 
 
- o Compiling with Qt4: Launch the .pro file. Make a "clean all" then "run qmake" then "Build All" then "run". The RTKBASE interface must embark. Otherwise, go to 3.); 
+ o Compiling with Qt4: 
+-Launch the .pro file. Make a "clean all" then "run qmake" then "Build All" then "run". 
+The RTKBASE interface must embark. Otherwise, go to 3.); 
 
 
 **II Building with terminal and Qmake**
