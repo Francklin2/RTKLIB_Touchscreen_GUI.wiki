@@ -33,4 +33,4 @@ You have to edit the UBX files to suit you configuration (RF link, Ntrip user an
 
 - Note 1: At this stage the needs of the sponsor have yet to be evaluated through testing "in charge"rover/base that it will perform. Returns will adapt better to the GUI "Proven" needs. The changes will focus on the data to display the data to save in the point file, and on the basis of the method configuration options menu.  
 - Note 2: It remains to operate the Base mode beyond the only radio connection (functional), and understand   the intricacies of str2str (Rtklib). These subtleties are on the command line allowing the transfer of  the position of the base to the rover via radio.     
- - Note 3:   The version used here is RTKLIB RTKLIB 2.4.2.p11, it can be updated to the latest version, just place    the latest sources files of RTKlib in the lib folder before recompiling in Qtcreator   
+- Note 3:   The version used here is RTKLIB RTKLIB 2.4.2.p11, it can be updated to the latest version, just place    the latest sources files of RTKlib in the lib folder before recompiling in Qtcreator   
