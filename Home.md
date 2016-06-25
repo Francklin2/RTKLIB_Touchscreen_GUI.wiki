@@ -9,18 +9,22 @@ It's still under construction....
 **SUMMARY:**
 
 
-I. Installation: 
-- 1.) Create the static library:
-- 2.) and .pro project
-- 3.) File access Rights  
+**- I Installation**
+ - 1.) Create the static library:
+ - 2.) and .pro project
+ - 3.) File access Rights  
 
-II Assembly and wiring
+**- II Assembly and wiring**
 
-III. ROVER mode
+**- III. ROVER mode**
 
-IV BASE mode
+**- IV BASE mode**
 
-V  Configuration files:
+**- V  Configuration files**
+
+
+
+
 
 
 **Preliminary information:**
