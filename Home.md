@@ -14,6 +14,8 @@ I. Installation:
 - 2.) and .pro project
 - 3.) File access Rights  
 
+II Assembly and wiring
+
 II. ROVER mode
 
 III BASE mode
