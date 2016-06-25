@@ -16,11 +16,11 @@ I. Installation:
 
 II Assembly and wiring
 
-II. ROVER mode
+III. ROVER mode
 
-III BASE mode
+IV BASE mode
 
-IV  Configuration files:
+V  Configuration files:
 
 
 **Preliminary information:**
