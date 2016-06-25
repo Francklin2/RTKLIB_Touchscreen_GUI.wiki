@@ -13,18 +13,28 @@ Create a bootable SD card with the downloaded disk image, you can use Rufus for 
 https://rufus.akeo.ie/ 
 
 Enable serial port(disable the serial console)
+use raspi-config to enable serial port , go to advanced , then go to serial port, choose no 
 
-`sudo rpi-serial-console disable `
+![](http://www.emmeshop.eu/blog/sites/files/image/u1/emmeshop-raspberry-serial-2.png)
+
+![](http://i0.wp.com/anderson69s.com/wp-content/uploads/2015/05/serial_pi_raspiconfig2.png)
+
+![](http://www.emmeshop.eu/blog/sites/files/image/u1/emmeshop-raspberry-serial-4.png)
+ 
+``
 
 Expand Filesystem to entire SD-Card:
 
 `sudo raspi-config`
 
-Select expand Filesystems and go.
+Select expand Filesystems and go, choose reboot on the next menu.
 
-Reboot Raspberry
+![](https://www.raspberrypi.org/documentation/configuration/images/raspi-config.png)
 
-`sudo reboot`
+![](http://tutos.monkeyd.fr/wp-content/uploads/Putty-raspi-config-Expand_filesystem-OK-01.png)
+
+
+
 
 
 
