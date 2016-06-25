@@ -1,6 +1,6 @@
    **INSTALLATION**   
 
-- Install a working raspbian imange on the Raspberry pi
+- Install a working raspbian image on the Raspberry pi
  
  To install system on a raspberry pi 2 with the touchscreen you can download a raspian image with all the touchscreen drivers, Qt4 and all compilation dependencies preinstalled here :
 
@@ -12,7 +12,7 @@ Create a bootable SD card with the downloaded disk image, you can use Rufus for 
 
 https://rufus.akeo.ie/ 
 
-Enable serial port(disable the serial console)
+o Enable serial port(disable the serial console)
 use raspi-config to enable serial port , go to advanced , then go to serial port, choose no 
 
 ![](http://www.emmeshop.eu/blog/sites/files/image/u1/emmeshop-raspberry-serial-2.png)
@@ -23,7 +23,7 @@ use raspi-config to enable serial port , go to advanced , then go to serial port
  
 ``
 
-Expand Filesystem to entire SD-Card:
+o Expand Filesystem to entire SD-Card:
 
 `sudo raspi-config`
 
@@ -38,21 +38,13 @@ Select expand Filesystems and go, choose reboot on the next menu.
 
 
 
+- **Copy RTKBASE on your raspberry**
+
 Open the terminal and clone the repository:
 
 git clone https://github.com/Francklin2/RTKLIB_Touchscreen_GUI
 
--Go to the RTKBASE directory:
 
-cd  RTKLIB_Touchscreen_GUI/RTKBASE/
-
--Run the script to compil:
-
-./build_rtkbase.sh
-
--Launch RTKBASE:
-
-./RTKBASE
 
 You can build the software with graphic interface (**I**) or terminal (**II**)
 
@@ -76,11 +68,11 @@ The file librtk.appear if the construction of the library was carried out optima
 The RTKBASE interface must embark. Otherwise, go to 3.); 
 
 
-**II Building with terminal and Qmake**
+**II Building with terminal and build script**
 
-Install qmake with 
+-Go to the RTKBASE directory:
 
-`sudo apt-get install qt4-qmake` 
+cd  RTKLIB_Touchscreen_GUI/RTKBASE/
 
 in the RTKBASE folder enter the following command to compile RTKBASE : `
 
