@@ -6,14 +6,27 @@
 
 https://drive.google.com/file/d/0B5xmVAi4jATOcXE3a3BWS0VDUUk/view?usp=sharing
 
-It was based on this original image with only the library for the touchscreen:
-
-
-https://drive.google.com/file/d/0B2SuLGFxizpVMzRtODVkN0tZVjA/view?usp=sharing
+It was based on this original image with only the library for the touchscreen: https://drive.google.com/file/d/0B2SuLGFxizpVMzRtODVkN0tZVjA/view?usp=sharing
 
 Create a bootable SD card with the downloaded disk image, you can use Rufus for that : 
 
 https://rufus.akeo.ie/ 
+
+Enable serial port(disable the serial console)
+
+`sudo rpi-serial-console disable `
+
+Expand Filesystem to entire SD-Card:
+
+`sudo raspi-config`
+
+Select expand Filesystems and go.
+
+Reboot Raspberry
+
+`sudo reboot`
+
+
 
 Open the terminal and clone the repository:
 
