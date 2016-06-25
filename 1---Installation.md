@@ -8,6 +8,10 @@ https://drive.google.com/file/d/0B5xmVAi4jATOcXE3a3BWS0VDUUk/view?usp=sharing
 
 It was based on this original image with only the library for the touchscreen: https://drive.google.com/file/d/0B2SuLGFxizpVMzRtODVkN0tZVjA/view?usp=sharing
 
+You can also download this Pré-installed image of RTKbase, this contain a master version (june 2016) with autoload and custom splash screen
+
+https://drive.google.com/open?id=0B5xmVAi4jATOcEQ1TWxaOXprMk0
+
 Create a bootable SD card with the downloaded disk image, you can use Rufus for that : 
 
 https://rufus.akeo.ie/ 
