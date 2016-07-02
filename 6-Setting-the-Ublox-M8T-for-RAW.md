@@ -7,7 +7,7 @@ Download and use the latset Ucenter, you can download it on Ublox site
 
 https://www.u-blox.com/en/product/u-center-windows
  
-By défault the port speed is often a 9600 bauds, for the first connexion attempt try 9600bauds, if you are not on the right speed you will see the settings but you wont be able to change them correctly. Once connected to the Ublox  , on main menu go to view>>configuration view, you can go in the PRT page to set serial speed a 115200bauds. click on send and go to the CFG page, click send again to save settings in flash (else modification will be lost at power off)
+By défault the port speed is often a 9600 bauds, for the first connexion attempt try 9600bauds, if you are not on the right speed you will see the settings but you wont be able to change them correctly. Once connected to the Ublox  , on main menu go to view>>configuration view, you can go in the PRT page to set serial speed a 115200bauds. click on send and go to the CFG page, click send again to save settings in flash (else modification will be lost at power off, do this each time you change a setting in Ucenter)
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Config_M8T.jpg) 
 
