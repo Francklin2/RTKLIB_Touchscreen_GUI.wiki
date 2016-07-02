@@ -126,8 +126,23 @@ Best way for me is option 4 because I do not use LXDE
 Source : http://www.raspberrypi-spy.co.uk/2014/05/how-to-autostart-apps-in-rasbian-lxde-desktop/ and Kikislater
 
 
+**Add a custom splash screen at boot**
 
-  
+ Install fbi
+
+
+`sudo apt-get install fbi`
+
+Copy the splashscreen image to be used
+
+Copy your custom splash image splash.png from /images folder into: /etc/  
+Copy the asplashscreen file in  /etc/init.d/
+Make the script executable and install it for init mode:
+
+`sudo chmod a+x /etc/init.d/asplashscreen`
+`sudo insserv /etc/init.d/asplashscreen`
+ 
+To remove text message edit /boot/cmdline.txt change console=tty1 to console=tty3  and add loglevel=3 at the end of file 
 
 **Note :**  
 Warning: Raspberry does not maintain an updated clock! Copying new filescompile may result in error because the Raspberry notes file change schedules in the future ... Check the time, adjust, via GPS or internet (automatic)!  
