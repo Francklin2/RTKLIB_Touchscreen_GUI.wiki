@@ -165,7 +165,7 @@ Warning: Raspberry does not maintain an updated clock! Copying new filescompile 
 3. ) For differential on the code use the "dgps" mode. 
 
 
-** INSTALLATION ON RASPBERRY 3 **
+**INSTALLATION ON RASPBERRY 3**
 
 `sudo apt-get install libqt4-dev`
 
