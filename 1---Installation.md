@@ -163,3 +163,17 @@ Warning: Raspberry does not maintain an updated clock! Copying new filescompile 
 1. ) To perform the "NTRIP caster" must use "static";
 2. ) For the calculation on phase L1 must be used "kinematic";
 3. ) For differential on the code use the "dgps" mode. 
+
+** INSTALLATION ON RASPBERRY 3 **
+`sudo apt-get install libqt4-dev`
+`sudo apt-get install libqt4-core`
+`sudo apt-get install libqt4-gui`
+`sudo apt-get install libqt4-xml`
+`sudo apt-get install libqt4-opengl`
+`sudo apt-get upgrade`
+`git clone https://github.com/Francklin2/RTKLIB_Touchscreen_GUI`
+`cd RTKLIB_Touchscreen_GUI/RTKBASE/`
+`chmod u+x build_rtkbase.sh`
+`./build_rtkbase.sh`
+
+`./RTKBASE`
