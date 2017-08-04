@@ -28,7 +28,7 @@ The RTK Kinematic has the same pros and cons than the RTK Static, but it is norm
 
 Here is a sum up of all configurations with its standard deviation, for more information about how we get these results check the part Result and process
 
-![test2](https://drive.google.com/drive/folders/0BwRVQR_suh7xdnplVFdUbkd0eUU)
+![test2](https://lh6.googleusercontent.com/GVCgJIBlq3P5OwwOxwZfT7q5nYJZblJd7Q7IQbMC0ROghYfY0mzamRx-ICXi_sJC8vWSkTYcz7kVSFk=w1366-h638-rw)
 
 ## Best conditions on the field
 
