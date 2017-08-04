@@ -16,8 +16,8 @@
 - Single: RTKlib only calculates its position standalone without any correction  
 - SBAS: RTKlib uses the correction provided by the EGNOS satellites in Europe and the WAAS satellites un USA. the correction is provided by a ground stations and returned to the SBAS satellites that return them to GNSS receiver.
 - DGPS: corrections RTKlib uses a ground station transmitted by RF link, GSM, or internet access, the proximity of correction stations provides a more locally adapted  corrections than  SBAS  
-- PPP-Static: RTKlib applies a smoothing on the path created by the raised positions to reduce positions errors (a kind of averaged) we can apply some DGPS corrections ( to set corrections you must configure a Ntrip account access in the configuration files * .ubx  
-- RTK static: RTKlib performs a differential calculation between the base ideally located idealy in less than 70Kmof the rover (the closer is the better). the distance and bearing between the rover and the base is taken into account (baseline). the calculation method knows that the rover is static.  
+- PPP-Static: RTKlib applies a smoothing on the path created by the raised positions to reduce positions errors (a kind of averaged) we can apply some DGPS corrections ( to set corrections you must configure a Ntrip account access in the configuration files * .ubx)  
+- RTK static: RTKlib performs a differential calculation between the base, ideally located idealy in less than 70Km of the rover (the closer is the better), and satellites. the distance and bearing between the rover and the base is taken into account (baseline). the calculation method knows that the rover is static.  
 - RTK kinematic: same calculation method as the RTK static but we know that the rover will move for the calculation. The resulting path is smoothed as for the PPP    
 
 
