@@ -1,6 +1,17 @@
 **Welcome to the RTKLIB_Touchscreen_GUI wiki !**
 
 It's still under construction....
+Look a the Beta version in Branch, some new features and some bugs to solve before release:
+- new pages in the wiki : tips and tools, test resulst by the ENG students
+- added save position option, you are able to save several point with choosen timing
+- added 8 custom configuration files to the original preset
+- added you can edit edit most of the RTKlib parameter for the custom config
+- new bug : position button crash the software
+- new bug : a keyboard appears when you save position option, click ok and saved parameters are good anyway
+- new bug : return button in edit interface may crash the software, ypu should alway lauch a configuration you edited then stop to avoid that
+
+
+ for the moment most of the software is useable, it's compiling with Qt 5.7, didn't test it yet on a Pi and will try with a Pi3.    
 
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Mainscreen.jpg)
