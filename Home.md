@@ -1,14 +1,29 @@
 **Welcome to the RTKLIB_Touchscreen_GUI wiki !**
 
 It's still under construction....
-Look a the Beta version in Branch, some new features and some bugs to solve before release:
-- new pages in the wiki : tips and tools, test resulst by the ENG students
+
+Release info :
+
+- Release V1.0:
+ GUI and easy access to RTKlib
+ Works with UBLOX GNSS modules (tested with M8T)
+ Run under RaspberryPi : need to build from source
+
+- Release v1.1:
+The real first release of RTKBASE GUI with RTKlib 2.4.2p11 for a raspberry Pi 2
+
+6 Presets for rover mode
+A Base mode with input/output configuration
+Build script autolaunch and splash screen at boot
+
+- Release v1.2:
+Same as v1.1 with latest stable RTKlib 2.4.2p12. 
+
+- master version:
 - added save position option, you are able to save several point with choosen timing
 - added 8 custom configuration files to the original preset
 - added you can edit edit most of the RTKlib parameter for the custom config
-- new bug : position button crash the software
-- new bug : a keyboard appears when you save position option, click ok and saved parameters are good anyway
-- new bug : return button in edit interface may crash the software, ypu should alway lauch a configuration you edited then stop to avoid that
+- issue : return button in edit interface may crash the software, ypu should alway lauch a configuration you edited then stop to avoid that
 
 
  for the moment most of the software is useable, it's compiling with Qt 5.7, didn't test it yet on a Pi and will try with a Pi3.    
