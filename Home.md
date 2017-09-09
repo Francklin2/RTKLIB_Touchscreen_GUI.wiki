@@ -4,29 +4,35 @@ It's still under construction....
 
 Release info :
 
-- Release V1.0:
- GUI and easy access to RTKlib
- Works with UBLOX GNSS modules (tested with M8T)
- Run under RaspberryPi : need to build from source
+ **Release V1.0**
+ 
+* -GUI and easy access to RTKlib
+*  -Works with UBLOX GNSS modules (tested with M8T)
+*  -Run under RaspberryPi : need to build from source
 
-- Release v1.1:
+  **Release v1.1**
+
 The real first release of RTKBASE GUI with RTKlib 2.4.2p11 for a raspberry Pi 2
 
-6 Presets for rover mode
-A Base mode with input/output configuration
-Build script autolaunch and splash screen at boot
+* 6 Presets for rover mode
+* A Base mode with input/output configuration
+* Build script autolaunch and splash screen at boot
 
-- Release v1.2:
-Same as v1.1 with latest stable RTKlib 2.4.2p12. 
+    **Release v1.2**
 
-- master version:
-- added save position option, you are able to save several point with choosen timing
-- added 8 custom configuration files to the original preset
-- added you can edit edit most of the RTKlib parameter for the custom config
-- issue : return button in edit interface may crash the software, ypu should alway lauch a configuration you edited then stop to avoid that
+* Same as v1.1 with latest stable RTKlib 2.4.2p12. 
+
+    **Master branch**
+* added data logging from the GNSS for post processing, just choose file in output of the basestation and it's done
+* added save position option, you are able to save X points ypu want to record with choosen timing
+* added 8 custom configuration files to the original preset
+* added you can edit edit most of the RTKlib parameter with the gui for the 8 custom config
+* added display of system and GNSS time and date in solution status windows
+* added Push button to set PI system date and time with GPS date and time
+* issue : return button in edit interface may freeze the software sometimes, allway lauch a configuration after you edited one then stop to avoid that
 
 
- for the moment most of the software is useable, it's compiling with Qt 5.7, didn't test it yet on a Pi and will try with a Pi3.    
+ Works with a Pié and Pi3
 
 
 ![](http://z1300clubdefrance.pagesperso-orange.fr/wiki/Mainscreen.jpg)
